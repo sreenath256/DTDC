@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f0515a;
+  --color-secondary: #354a9c;
+
+  --font-onest: "Onest", sans-serif;
+}
